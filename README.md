@@ -1,9 +1,9 @@
 # The Critical Loss for Online Learning of Multivariate Smooth Functions
 
-[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/critical-smooth-online-learning.html) | [DOI](https://doi.org/10.5281/zenodo.25741271)
+[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/critical-smooth-online-learning.html) | [DOI](https://doi.org/10.5281/zenodo.25753624)
 
-When can an online learner keep total prediction error bounded over arbitrarily many evaluations of a multivariate smooth function?
+When can a learner predict a smooth function online with bounded cumulative error, even after occasional false reports?
 
-The function is defined on the unit cube with a derivative norm bound on every axis-parallel line. The paper determines the minimax cumulative power loss up to constants across dimensions d ≥ 2, horizons and loss exponents. For Lipschitz functions at the critical power d, cumulative loss remains bounded in dimensions three and higher but grows as log log T in the plane over T rounds. When the derivative norm exponent equals d, the critical loss instead grows as (log T)^(d−1). The proof combines minimum-energy interpolation with lower bounds that respect all line constraints.
+An adversary queries points in a unit cube of dimension d, and the function has derivative of bounded Lᵠ norm along each coordinate line. For Lipschitz functions and loss equal to absolute error raised to power d, the minimax total grows as log log T over T predictions in the plane and stays bounded in higher dimensions. The analysis identifies the critical power for weaker smoothness using minimum-energy interpolation and localized perturbations. With up to η corrupted responses, the paper gives an additive order η guarantee after accounting for warm-up and an exact formula at sufficiently high finite powers.
 
-Keywords: online regression, online prediction, Lipschitz functions, Sobolev smoothness, minimax loss, multivariate interpolation
+Keywords: online learning, realizable regression, Sobolev spaces, minimax prediction, cumulative loss
